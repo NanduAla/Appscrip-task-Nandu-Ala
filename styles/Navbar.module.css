@@ -1,0 +1,164 @@
+.header {
+  border-bottom: 1px solid #eaeaea;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+.logo a {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #000;
+  text-decoration: none;
+}
+
+.searchWrapper {
+  position: relative;
+  flex: 1;
+  max-width: 500px;
+  margin: 0 2rem;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.6rem 2.5rem;
+  border: 1px solid #ddd;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  font-size: 1.3rem;
+  position: relative;
+}
+
+.iconWrapper {
+  position: relative;
+  cursor: pointer;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background-color: #ff4d4f;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.8rem 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: #ff4d4f;
+}
+
+@media (max-width: 768px) {
+  .menuBtn {
+    display: block;
+  }
+
+  .searchWrapper {
+    display: none;
+  }
+
+  .nav {
+    flex-direction: column;
+    display: none;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
+.logoLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #4f46e5;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+.logoLink i {
+  color: #f97316; /* bright orange flame */
+  font-size: 1.6rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.logoLink:hover {
+  color: #7c3aed;
+}
+
+.logoLink:hover i {
+  transform: rotate(-10deg) scale(1.1);
+}
+.logoImage {
+  height: 40px;
+  width: 40px;
+  margin-right: 8px;
+  object-fit: contain;
+  vertical-align: middle;
+}

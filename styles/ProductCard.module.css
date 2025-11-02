@@ -1,0 +1,129 @@
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Wrapper */
+.imageWrap {
+  width: 100%;
+  height: 260px;
+  background: #f9fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.imageWrap img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* ❤️ Heart Button */
+.heartBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(147, 51, 234, 0.3);
+  transition: all 0.3s ease;
+}
+
+.heartBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 14px rgba(79, 70, 229, 0.4);
+}
+
+.heartOutline {
+  color: #fff;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.heartFilled {
+  color: #ef4444;
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+/* Content Section */
+.cardContent {
+  padding: 18px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+  text-align: center;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+  height: 40px;
+  overflow: hidden;
+  text-transform: capitalize;
+}
+
+.description {
+  font-size: 13px;
+  color: #6b7280;
+  height: 38px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 16px;
+}
+
+/* Equal card height for large screens */
+@media (min-width: 1024px) {
+  .card {
+    min-height: 450px;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .imageWrap {
+    height: 220px;
+  }
+
+  .title {
+    font-size: 15px;
+  }
+
+  .price {
+    font-size: 16px;
+  }
+}
